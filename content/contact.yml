@@ -1,0 +1,86 @@
+title: Website Demo
+seo:
+  page_description:
+  canonical_url:
+  featured_image:
+  featured_image_alt:
+  author_twitter_handle:
+  open_graph_type:
+  no_index: false
+content_blocks:
+  - _block_name: section/contacthero
+    status: true
+    background_color: '#ffffff'
+    background_image: ~
+    background_color_container: '#FFFFFF'
+    label: <p>Fastboy Nail Spa</p>
+    sub_label: CONTACT
+    image_decor: /images/background-contact.png
+    information_contact:
+    - label: Address
+      desc: <p>11011 Richmond Ave, Ste 900,</p><p>Houston, Texas 77042</p>
+      icon: /images/icon-location-contact.svg
+      icon_alt: Icon Location Alt
+      item_prop: address
+    - label: Phone
+      desc: <p><a href="tel:832-968-6668">832-968-6668</a></p>
+      icon: /images/icon-phone-contact.svg
+      icon_alt: Icon phone Alt
+      item_prop: phone
+    - label: Email
+      desc: <p><a href="mailto:contact@fastboy.net">contact@fastboy.net</a></p>
+      icon: /images/MdiEmail.svg
+      icon_alt: Icon phone Alt
+      item_prop: phone
+    title_form: Contact Form
+    color_text: '#666666'
+    border: 0
+    form:
+    - fields: text
+      status_error: true
+      error: Please this is a required field.
+      label: Your Name
+      placehoder: Please enter your name
+    - fields: email
+      status_error: true
+      error: Please this is a required field.
+      label: Email
+      placehoder: Please enter email
+    - fields: tel
+      status_error: true
+      error: Please this is a required field.
+      label: Phone Number
+      placehoder: Please enter phone number
+    - fields: textarea
+      status_error: true
+      error: Please this is a required field.
+      label: Message
+      placehoder: Please enter message
+    button:
+      background: '#dfba9f'
+      color: '#ffffff'
+      border: 1
+      text_button: send us
+      variant: solid
+      width_button: auto
+      align_button: center
+
+  - _block_name: section/contact
+    status: true
+    background:
+      color: ''
+      image: ''
+    map: <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3464.742267448642!2d-95.57343112478767!3d29.72722407508493!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8640ddc6ed681049%3A0x74ace03ed50728e8!2sFastboy%20Marketing%20%26%20Construction!5e0!3m2!1svi!2s!4v1705473409196!5m2!1svi!2s" class="w-full h-[450px]"></iframe>
+    social:
+      title: 'Follow us'
+      list_social:
+        - image: /images/icon-facebook.png
+          link: '/#'
+          open_new_tab: false
+        - image: /images/icon-instagram.png
+          link: '/#'
+          open_new_tab: false
+        - image: /images/icon-google.png
+          link: '/#'
+          open_new_tab: false
+  

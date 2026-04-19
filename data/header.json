@@ -1,0 +1,48 @@
+{
+  "en":{ 
+    "logo": "/images/logo.png",
+    "logo_alt": "Logo alt",
+    "background_color" : "#f7f7f7",
+    "items": [
+      {
+        "link": "/",
+        "text": "Home",
+        "open_new_tab": false
+      },
+      {
+        "link": "/about",
+        "text": "About Us",
+        "open_new_tab": false
+      },
+      {
+        "link": "/service",
+        "text": "Services",
+        "open_new_tab": false
+      },
+      {
+        "link": "/gallery",
+        "text": "Gallery",
+        "open_new_tab": false
+      },
+      {
+        "link": "/contact",
+        "text": "Contact",
+        "open_new_tab": false
+      }
+    ],
+    "button": {
+      "is_show": true,
+      "open_new_tab": true,
+      "link": "/#",
+      "label": "Book Now"
+    },
+    "_inputs": {
+      "logo": {
+        "type": "image"
+      },
+      "background_color": {
+        "type": "color"
+      }
+    }
+  }
+}

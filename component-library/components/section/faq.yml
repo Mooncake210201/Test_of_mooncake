@@ -1,0 +1,42 @@
+# Metadata about this component, to be used in the CMS
+spec:
+  structures:
+    - content_blocks
+  label: FAQ Section
+  description: FAQ Section
+  icon: "i-mdi-home"
+
+# Defines the structure of this component, as well as the default values
+blueprint:
+  status: true
+  background:
+    color: ''
+    image: ''
+  title: "Frequently Asked Questions"
+  list_item:
+    - title: "Do I need a makeup trial?"
+      description: "Nulla posuere tortorum nisan tempere scelerisque etiam ornare fros metuenm the ravidiante sociates vestibute. Integer ac molestiae nisl orci varius natoque penatitis magnis the duru parturient monte nascetur ridiculus lacus suscipit congue dona miss the rana risus."
+
+# Overrides any fields in the blueprint when viewing this component in the component browser
+preview:
+
+# Any extra CloudCannon inputs configuration to apply to the blueprint
+_inputs:
+  status:
+    label: Active Section
+    type: toggle
+  background.color:
+    type: color
+    label: Background Color
+  background.image:
+    type: image
+    label: Background Image
+  title:
+    label: Title Section
+    type: text
+  list_item[*].title:
+    label: Question
+    type: text
+  list_item[*].description:
+    label: Answer
+    type: markdown

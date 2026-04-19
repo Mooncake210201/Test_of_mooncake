@@ -1,0 +1,67 @@
+# Metadata about this component, to be used in the CMS
+spec:
+  structures:
+    - content_blocks
+  label: Hero Section
+  description: Hero Section
+  icon: "cottage"
+
+# Defines the structure of this component, as well as the default values
+blueprint:
+  status: true
+  left:
+    label: 'Fastboy Nail Spa 2'
+    sub_title: Hello, I'am Fastboy! I love people love to fell beautiful, which is the reason I've spent last 12 years engulfed in doing Nails.
+    image: '/images/Glo-nail-spa-banner-01.jpg'
+    image_alt: 'Image'
+  first:
+    label: 'Special'
+    description_simple: 'Best Nails Design For You'
+    image: '/images/Glo-nail-spa-banner-02.jpg'
+    image_alt: 'Image'
+    button:
+      is_show: true
+      open_new_tab: false
+      label: 'View More'
+      link: '/#'
+  second:
+    label: 'Services'
+    description_simple: 'We Have Many Services'
+    image: '/images/Glo-nail-spa-banner-03.jpg'
+    image_alt: 'Image'
+    button:
+      is_show: true
+      open_new_tab: false
+      label: 'View More'
+      link: '/#'
+  third:
+    label: 'Promotion'
+    description_simple: ''
+    image: '/images/Glo-nail-spa-banner-04.jpg'
+    image_alt: 'Image'
+    button:
+      is_show: true
+      open_new_tab: false
+      label: 'View More'
+      link: '/#'
+
+# Overrides any fields in the blueprint when viewing this component in the component browser
+preview:
+
+# Any extra CloudCannon inputs configuration to apply to the blueprint
+_inputs:
+  left.image:
+    label: Banner
+    type: image
+  left.sub_title:
+    label: Subtile
+    type: markdown
+  first.image:
+    label: Banner
+    type: image
+  second.image:
+    label: Banner
+    type: image
+  third.image:
+    label: Banner
+    type: image

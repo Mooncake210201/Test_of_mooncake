@@ -1,0 +1,38 @@
+# Metadata about this component, to be used in the CMS
+spec:
+  structures:
+    - content_blocks
+  label: Title Service Section
+  description: Title Service Section
+  icon: 'i-mdi-home'
+
+# Defines the structure of this component, as well as the default values
+blueprint:
+  status: true
+  background:
+    color: ''
+    image: ''
+  title: Services
+  description: 'We Have Many Services' 
+  
+
+# Overrides any fields in the blueprint when viewing this component in the component browser
+preview:
+
+# Any extra CloudCannon inputs configuration to apply to the blueprint
+_inputs:
+  status:
+    type: toggle
+    label: Active Section
+  background.color:
+    type: color
+    label: Background Color
+  background.image:
+    type: image
+    label: Background Image
+  title:
+    type: text
+    label: Title
+  description:
+    type: markdown_simple
+    label: Description

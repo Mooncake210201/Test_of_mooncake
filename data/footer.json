@@ -1,0 +1,73 @@
+{
+  "en": {
+    "background": "#f3f3f3",
+    "background_copyright": "#f3f3f3",
+    "logo": "/images/logo.png",
+    "logo_alt": "Logo alt",
+    "button_phone": {
+      "is_show": true,
+      "label": "CALL NOW"
+    },
+    "button_book": {
+      "is_show": true,
+      "label": "BOOK NOW",
+      "link": "/#",
+      "open_new_tab": false
+    },
+    "services": {
+      "label": "Menu",
+      "list_nav": [
+        {
+          "label": "Specialties",
+          "link": "/#",
+          "open_new_tab": false
+        },
+        {
+          "label": "Services",
+          "link": "/#",
+          "open_new_tab": false
+        },
+        {
+          "label": "Gallery",
+          "link": "/#",
+          "open_new_tab": false
+        }
+      ]
+    },
+    "nav": {
+      "label": "Contact Us"
+    },
+    "text_bottom_footer": "© Copyright by Fastboy Marketing. All Rights Reserved.",
+    "_inputs": {
+      "background": {
+        "type": "color"
+      },
+      "social[*].is_show": {
+        "type": "toggle",
+        "label": "Show/Hide Button"
+      },
+      "background_copyright": {
+        "type": "color"
+      },
+      "logo": {
+        "type": "image"
+      },
+      "contact[*].image": {
+        "type": "image"
+      },
+      "payment[*].image": {
+        "type": "image"
+      },
+      "description": {
+        "type": "markdown"
+      },
+      "text_bottom_footer": {
+        "type": "markdown"
+      },
+      "button_phone.is_show": {
+        "type": "toggle",
+        "label": "Show/Hide Button"
+      }
+    }
+  }
+}

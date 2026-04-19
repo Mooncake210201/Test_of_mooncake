@@ -1,0 +1,124 @@
+title: Website Demo
+seo:
+  page_description:
+  canonical_url:
+  featured_image:
+  featured_image_alt:
+  author_twitter_handle:
+  open_graph_type:
+  no_index: false
+content_blocks:
+  - _block_name: section/hero
+    status: true
+    left:
+      label: 'Fastboy Nail Spa 2'
+      sub_title: Hello, I'am Fastboy! I love people love to fell beautiful, which is the reason I've spent last 12 years engulfed in doing Nails.
+      image: '/images/image_nail.jpg'
+      image_alt: 'Image'
+    first:
+      label: 'Special'
+      description_simple: 'Best Nails Design For You'
+      image: '/images/Glo-nail-spa-banner-02.jpg'
+      image_alt: 'Image'
+      button:
+        is_show: true
+        open_new_tab: false
+        label: 'View More'
+        link: '/#'
+    second:
+      label: 'Services'
+      description_simple: 'We Have Many Services'
+      image: '/images/Glo-nail-spa-banner-03.jpg'
+      image_alt: 'Image'
+      button:
+        is_show: true
+        open_new_tab: false
+        label: 'View More'
+        link: '/#'
+    third:
+      label: 'Promotion'
+      description_simple: ''
+      image: '/images/Glo-nail-spa-banner-04.jpg'
+      image_alt: 'Image'
+      button:
+        is_show: true
+        open_new_tab: false
+        label: 'View More'
+        link: '/#'
+
+  - _block_name: section/about
+    status: true
+    background:
+      color: ''
+      image: ''
+    title : 'About Fastboy Nail Spa 2'
+    description_simple: 'Our Fastboy Nail Spa 2 is dedicated to bringing top-of-the-line products mixed with expert techniques to the Fastboy Nail Spa 2 industry. Offering many services such as Manicure, Pedicure, and Artificial Nails allows us to be a one-stop destination for those looking for a complete rejuvenating experience. The friendly staff creates an atmosphere of urban relaxation. We are always trying to be innovative with design and trend, always up-to-date with what the industry has to offer.'
+    image: '/images/Glo-nail-spa-banner-03.jpg'
+    image_alt: 'Image'
+    button:
+      is_show: true
+      open_new_tab: false
+      label: 'BOOK NOW'
+      link: '/#'
+
+  - _block_name: section/service
+    status: true
+    background:
+      color: ''
+      image: ''
+    title: Our Services
+    description_simple: 'We Have Many Services'
+    button:
+      is_show: true
+      open_new_tab: false
+      label: 'VIEW ALL'
+      link: '/service'
+
+
+  - _block_name: section/gallery
+    status: true
+    background:
+      color: ''
+      image: ''
+    sort: 'Default'
+    title: Gallery
+    description_simple: 'Top Best Ever Finished'
+    button:
+      is_show: true
+      open_new_tab: false
+      label: 'VIEW ALL'
+      link: '/gallery'
+
+  - _block_name: section/faq
+    status: true
+    title: "Frequently Asked Questions"
+    list_item:
+      - title: "Do I need a makeup trial?"
+        description: "Nulla posuere tortorum nisan tempere scelerisque etiam ornare fros metuenm the ravidiante sociates vestibute. Integer ac molestiae nisl orci varius natoque penatitis magnis the duru parturient monte nascetur ridiculus lacus suscipit congue dona miss the rana risus."
+      - title: "How do I book my makeup trial?"
+        description: "Nulla posuere tortorum nisan tempere scelerisque etiam ornare fros metuenm the ravidiante sociates vestibute. Integer ac molestiae nisl orci varius natoque penatitis magnis the duru parturient monte nascetur ridiculus lacus suscipit congue dona miss the rana risus."
+      - title: "How lonag ahead do I need to book you for my wedding makeup?"
+        description: "Nulla posuere tortorum nisan tempere scelerisque etiam ornare fros metuenm the ravidiante sociates vestibute. Integer ac molestiae nisl orci varius natoque penatitis magnis the duru parturient monte nascetur ridiculus lacus suscipit congue dona miss the rana risus."
+      - title: "Do you have a selection of vegan products?"
+        description: "Nulla posuere tortorum nisan tempere scelerisque etiam ornare fros metuenm the ravidiante sociates vestibute. Integer ac molestiae nisl orci varius natoque penatitis magnis the duru parturient monte nascetur ridiculus lacus suscipit congue dona miss the rana risus."
+      - title: "Are you available for destination weddings?"
+        description: "Nulla posuere tortorum nisan tempere scelerisque etiam ornare fros metuenm the ravidiante sociates vestibute. Integer ac molestiae nisl orci varius natoque penatitis magnis the duru parturient monte nascetur ridiculus lacus suscipit congue dona miss the rana risus."
+      
+  - _block_name: section/contact
+    status: true
+    background:
+      color: ''
+      image: ''
+    map: <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3464.742267448642!2d-95.57343112478767!3d29.72722407508493!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8640ddc6ed681049%3A0x74ace03ed50728e8!2sFastboy%20Marketing%20%26%20Construction!5e0!3m2!1svi!2s!4v1705473409196!5m2!1svi!2s" class="w-full h-[450px]"></iframe>
+    social:
+      title: 'Follow us'
+      list_social:
+        - image: /images/icon-facebook.png
+          link: '/#'
+          open_new_tab: false
+        - image: /images/icon-instagram.png
+          link: '/#'
+          open_new_tab: false
+        - image: /images/icon-google.png
+          link: '/#'
+          open_new_tab: false

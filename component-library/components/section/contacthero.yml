@@ -1,0 +1,190 @@
+# Metadata about this component, to be used in the CMS
+spec:
+  structures:
+    - content_blocks
+  label: Contact Hero Section
+  description: Contact Hero Section
+  icon: 'cottage'
+
+# Defines the structure of this component, as well as the default values
+blueprint:
+  status: true
+  background_color: '#f9f1ec'
+  background_image:
+  background_color_container: '#FFFFFF'
+  label: Beau Spa
+  sub_label: CONTACT
+  image_decor: /images/background-contact.png
+  information_contact:
+    - label: Address
+      desc: 11011 Richmond Ave,<br> Ste 250<br> Houston, TX 77042
+      icon: /images/icon-location-contact.svg
+      icon_alt: Icon Location Alt
+      item_prop: address
+  title_form: contact form
+  color_text: "#666666"
+  border: 0
+  form:
+    - fields: text
+      status_error: true
+      error: Please this is a required field.
+      label: Your Name
+      placehoder: Please enter your name
+    - fields: email
+      status_error: true
+      error: Please this is a required field.
+      label: Email
+      placehoder: Please enter email
+    - fields: tel
+      status_error: true
+      error: Please this is a required field.
+      label: Phone Number
+      placehoder: Please enter phone number
+    - fields: textarea
+      status_error: true
+      error: Please this is a required field.
+      label: Message
+      placehoder: Please enter message
+  button:
+    background: "#dfba9f"
+    color: "#ffffff"
+    border: 1
+    text_button: send us
+    variant: solid
+    width_button: auto
+    align_button: center
+
+# Overrides any fields in the blueprint when viewing this component in the component browser
+preview:
+
+# Any extra CloudCannon inputs configuration to apply to the blueprint
+_inputs:
+  status:
+    type: toggle
+    label: Active Section
+  background_color:
+    type: color
+    label: Background Color
+  background_color_container:
+    type: color
+    label: Background color of container
+  label:
+    type: markdown_simple
+    label: Label
+  sub_label:
+    type: markdown_simple
+    label: Sub label
+  image_decor:
+    type: image
+    label: Image decor
+
+  # Cấu hình hiển thị tên cho danh sách Thông tin liên hệ
+  information_contact:
+    type: array
+    label: Information Contact
+    options:
+      preview:
+        text:
+          - key: label
+        subtext:
+          - key: desc
+  
+  information_contact[*].label:
+    type: text
+    label: Label of information
+  information_contact[*].desc:
+    type: markdown_simple
+    label: Description of information
+  information_contact[*].icon:
+    type: image
+    label: Icon of information (Line information will hide if you delete this field)
+  information_contact[*].icon_alt:
+    type: text
+    label: Icon Alt of information
+  information_contact[*].item_prop:
+    type: text
+    label: SEO Item Prop (Don't allow edits unless you know about SEO)
+
+  title_form:
+    label: Title Form
+    type: text
+  color_text:
+    label: Color Text
+    type: color
+  border:
+    label: Border Radius Fields
+    type: text
+
+  # Cấu hình hiển thị tên cho danh sách các trường trong Form
+  form:
+    label: Form Contact
+    description: Add new form fields.
+    type: array
+    options:
+      preview:
+        text:
+          - key: label
+        subtext:
+          - key: fields
+
+  form[*].fields:
+    label: Type Fields
+    type: select
+    options:
+      values:
+        - text
+        - textarea
+        - email
+        - tel
+        - file
+  form[*].error:
+    label: Text Required
+    type: text
+  form[*].status_error:
+    label: Required
+    type: toggle
+  form[*].label:
+    label: Label
+    type: text
+  form[*].placehoder:
+    label: Placeholder
+    type: text
+
+  # Cấu hình Button
+  button.text_button:
+    label: Button Text
+    type: text
+  button.background:
+    label: Background Color
+    type: color
+  button.color:
+    label: Text Color
+    type: color
+  button.border:
+    label: Border Radius
+    type: text
+  button.variant:
+    label: Variant Button
+    type: select
+    options:
+      values:
+        - solid
+        - outline
+  button.width_button:
+    label: Width Button
+    type: select
+    options:
+      values:
+        - auto
+        - 1/2
+        - 1/3
+        - 1/4
+        - full
+  button.align_button:
+    label: Align Button
+    type: select
+    options:
+      values:
+        - left
+        - right
+        - center

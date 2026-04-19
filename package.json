@@ -1,0 +1,41 @@
+{
+  "name": "nuxt-app",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "newzen fetch-routes-generate && node public/js/fetch-theme-color.js && nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "devDependencies": {
+    "@nuxt/devtools": "latest",
+    "@nuxtjs/eslint-config-typescript": "^12.1.0",
+    "@nuxtjs/eslint-module": "^4.1.0",
+    "nuxt": "^3.8.1",
+    "sass": "^1.69.5",
+    "vue": "^3.3.8",
+    "vue-router": "^4.2.5"
+  },
+  "dependencies": {
+    "@nuxt/content": "^2.8.5",
+    "@nuxt/image": "1.0.0-rc.3",
+    "@pinia/nuxt": "^0.5.1",
+    "bootstrap": "^5.3.3",
+    "bootstrap-icons": "^1.11.3",
+    "dayjs": "^1.11.10",
+    "js-yaml": "^4.1.0",
+    "newzen-connector": "~1.0.82",
+    "node-fetch": "^3.3.2",
+    "nuxt-rating": "^0.0.15",
+    "nuxt-swiper": "^1.2.2",
+    "pinia": "^2.1.7",
+    "require-polyfills": "^1.0.1",
+    "sitemap": "^8.0.0",
+    "swiper": "^11.0.5",
+    "typescript": "^5.2.2",
+    "v-calendar": "^3.1.2",
+    "vue-easy-lightbox": "^1.19.0"
+  },
+  "packageManager": "pnpm@9.6.0+sha512.38dc6fba8dba35b39340b9700112c2fe1e12f10b17134715a4aa98ccf7bb035e76fd981cf0bb384dfa98f8d6af5481c2bef2f4266a24bfa20c34eb7147ce0b5e"
+}

@@ -1,0 +1,466 @@
+title: Website Demo
+seo:
+  page_description:
+  canonical_url:
+  featured_image:
+  featured_image_alt:
+  author_twitter_handle:
+  open_graph_type:
+  no_index: false
+content_blocks:
+  - _block_name: services/item
+    status: true
+    is_show_switch_price: false
+    is_reverse: true
+    image: /images/Glo-nail-spa-banner-03.jpg
+    image_alt: Nails
+    background:
+      color: ""
+      image: ""
+    width: "Half"
+    label: MANICURES
+    description_simple: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus in risus id felis pretium blandit. Integer consequat nunc et lacus vulputate, et faucibus massa sagittis"
+    list_service:
+      - label: KIDS Royalty Pedicure
+        price: $35
+        description_simple: ""
+      - label: KIDS Royalty Pedicure
+        price: $35
+        description_simple: ""
+    second_cat:
+      - label: Full Set
+        description_simple: ""
+        list_service:
+          - label: KIDS Royalty Pedicure
+            price: $35
+            description_simple: ""
+          - label: KIDS Royalty Pedicure
+            price: $35
+            description_simple: ""
+          - label: KIDS Royalty Pedicure
+            price: $35
+            description_simple: ""
+          - label: KIDS Royalty Pedicure
+            price: $35
+            description_simple: ""
+          - label: KIDS Royalty Pedicure
+            price: $35
+            description_simple: ""
+          - label: KIDS Royalty Pedicure
+            price: $35
+            description_simple: ""
+        third_cat:
+          - label: MANICURES
+            description_simple: ""
+            list_service:
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+          - label: MANICURES
+            description_simple: ""
+            list_service:
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+          - label: MANICURES
+            description_simple: ""
+            list_service:
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+          - label: MANICURES
+            description_simple: ""
+            list_service:
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+  - _block_name: services/item
+    status: true
+    is_show_switch_price: false
+    is_reverse: false
+    image: /images/5.png
+    image_alt: Nails
+    background:
+      color: ""
+      image: ""
+    width: "Half"
+    label: PEDICURES
+    description_simple: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus in risus id felis pretium blandit. Integer consequat nunc et lacus vulputate, et faucibus massa sagittis"
+    list_service:
+      - label: KIDS Royalty Pedicure
+        price: $35
+        description_simple: ""
+      - label: KIDS Royalty Pedicure
+        price: $35
+        description_simple: ""
+    second_cat:
+      - label: Full Set
+        description_simple: ""
+        list_service:
+          - label: KIDS Royalty Pedicure
+            price: $35
+            description_simple: ""
+          - label: KIDS Royalty Pedicure
+            price: $35
+            description_simple: ""
+          - label: KIDS Royalty Pedicure
+            price: $35
+            description_simple: ""
+          - label: KIDS Royalty Pedicure
+            price: $35
+            description_simple: ""
+          - label: KIDS Royalty Pedicure
+            price: $35
+            description_simple: ""
+          - label: KIDS Royalty Pedicure
+            price: $35
+            description_simple: ""
+        third_cat:
+          - label: MANICURES
+            description_simple: ""
+            list_service:
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+          - label: MANICURES
+            description_simple: ""
+            list_service:
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+          - label: MANICURES
+            description_simple: ""
+            list_service:
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+          - label: MANICURES
+            description_simple: ""
+            list_service:
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+  - _block_name: services/item
+    status: true
+    is_show_switch_price: false
+    is_reverse: true
+    image: /images/service_item.jpg
+    image_alt: Nails
+    background:
+      color: ""
+      image: ""
+    width: "Half"
+    label: NAIL ENHANCEMENTS
+    description_simple: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus in risus id felis pretium blandit. Integer consequat nunc et lacus vulputate, et faucibus massa sagittis"
+    list_service:
+      - label: KIDS Royalty Pedicure
+        price: $25-32 UP
+        description_simple: ""
+      - label: KIDS Royalty Pedicure
+        price: $25-32 UP
+        description_simple: ""
+    second_cat:
+      - label: Full Set
+        description_simple: ""
+        list_service:
+          - label: KIDS Royalty Pedicure
+            price: $25-32 UP
+            description_simple: ""
+          - label: KIDS Royalty Pedicure
+            price: $25-32 UP
+            description_simple: ""
+          - label: KIDS Royalty Pedicure
+            price: $35
+            description_simple: ""
+          - label: KIDS Royalty Pedicure
+            price: $35
+            description_simple: ""
+          - label: KIDS Royalty Pedicure
+            price: $35
+            description_simple: ""
+          - label: KIDS Royalty Pedicure
+            price: $35
+            description_simple: ""
+        third_cat:
+          - label: MANICURES
+            description_simple: ""
+            list_service:
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+          - label: MANICURES
+            description_simple: ""
+            list_service:
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+          - label: MANICURES
+            description_simple: ""
+            list_service:
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+          - label: MANICURES
+            description_simple: ""
+            list_service:
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+  - _block_name: services/item
+    status: true
+    is_show_switch_price: false
+    is_reverse: false
+    image: /images/Glo-nail-spa-banner-04.jpg
+    image_alt: Nails
+    background:
+      color: ""
+      image: ""
+    width: "Half"
+    label: NAIL ENHANCEMENTS
+    description_simple: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus in risus id felis pretium blandit. Integer consequat nunc et lacus vulputate, et faucibus massa sagittis"
+    list_service:
+      - label: KIDS Royalty Pedicure
+        price: $25-32 UP
+        description_simple: ""
+      - label: KIDS Royalty Pedicure
+        price: $25-32 UP
+        description_simple: ""
+    second_cat:
+      - label: Full Set
+        description_simple: ""
+        list_service:
+          - label: KIDS Royalty Pedicure
+            price: $25-32 UP
+            description_simple: ""
+          - label: KIDS Royalty Pedicure
+            price: $25-32 UP
+            description_simple: ""
+          - label: KIDS Royalty Pedicure
+            price: $35
+            description_simple: ""
+          - label: KIDS Royalty Pedicure
+            price: $35
+            description_simple: ""
+          - label: KIDS Royalty Pedicure
+            price: $35
+            description_simple: ""
+          - label: KIDS Royalty Pedicure
+            price: $35
+            description_simple: ""
+        third_cat:
+          - label: MANICURES
+            description_simple: ""
+            list_service:
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+          - label: MANICURES
+            description_simple: ""
+            list_service:
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+          - label: MANICURES
+            description_simple: ""
+            list_service:
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+          - label: MANICURES
+            description_simple: ""
+            list_service:
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""
+              - label: Gel Manicure
+                price: $35
+                description_simple: ""

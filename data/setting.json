@@ -1,0 +1,44 @@
+{
+  "en": {
+    "title": "Fastboy Nail Spa 2",
+    "address": {
+      "label": "Location",
+      "text": "11011 Richmond Ave, Ste 900, Houston, Texas 77042",
+      "open_new_tab": false,
+      "link": "/#"
+    },
+    "phone": { "label": "Phone", "text": "832-968-6668" },
+    "email": { "label": "Email", "text": "contact@fastboy.net" },
+    "business": {
+      "label": "BUSINESS HOURS",
+      "hours": [
+        {
+          "text": "Mon - Fri:",
+          "hours": "10:00 am - 7:00 pm"
+        },
+        {
+          "text": "Saturday:",
+          "hours": "10:00 am - 6:00 pm"
+        },
+        {
+          "text": "Sunday:",
+          "hours": "Closed"
+        }
+      ]
+    },
+    "_inputs": {
+      "title": {
+        "type": "text"
+      },
+      "address.label": {
+        "type": "text"
+      },
+      "phone.label": {
+        "type": "text"
+      },
+      "email.label": {
+        "type": "text"
+      }
+    }
+  }
+}

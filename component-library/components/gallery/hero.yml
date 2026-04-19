@@ -1,0 +1,43 @@
+# Metadata about this component, to be used in the CMS
+spec:
+  structures:
+    - content_blocks
+  label: Gallery Hero
+  description: Gallery Hero
+  icon: 'cottage'
+
+# Defines the structure of this component, as well as the default values
+blueprint:
+  status: true
+  sort: "Default"
+  background_color: ""
+  gallery_items:
+    - label: Nails Design
+      is_hot: true
+      item:
+        - image: /images/Glo-nail-spa-banner-03.jpg
+          image_alt: Nails 1
+          is_hot: true
+          priority: 0
+          created_at: 1730344576000
+
+# Overrides any fields in the blueprint when viewing this component in the component browser
+preview:
+
+# Any extra CloudCannon inputs configuration to apply to the blueprint
+_inputs:
+  status:
+    type: toggle
+    label: Active Section
+  background_color:
+    type: color
+    label: Background Color
+  gallery_items[*].label:
+    type: text
+    label: Gallery Item Label
+  gallery_items[*].item[*].image:
+    type: image
+    label: Image
+  gallery_items[*].item[*].image_alt:
+    type: text
+    label: Image alt

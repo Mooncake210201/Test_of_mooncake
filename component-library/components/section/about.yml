@@ -1,0 +1,56 @@
+# Metadata about this component, to be used in the CMS
+spec:
+  structures:
+    - content_blocks
+  label: About Section
+  description: About Section
+  icon: 'i-mdi-home'
+
+# Defines the structure of this component, as well as the default values
+blueprint:
+  status: true
+  background:
+    color: ''
+    image: ''
+  title : 'About Fastboy Nail Spa 2'
+  description_simple: 'Our Fastboy Nail Spa 2 is dedicated to bringing top-of-the-line products mixed with expert techniques to the Fastboy Nail Spa 2 industry. Offering many services such as Manicure, Pedicure, and Artificial Nails allows us to be a one-stop destination for those looking for a complete rejuvenating experience. The friendly staff creates an atmosphere of urban relaxation. We are always trying to be innovative with design and trend, always up-to-date with what the industry has to offer.'
+  image: '/images/Glo-nail-spa-banner-03.jpg'
+  image_alt: 'Image'
+  button:
+    is_show: true
+    open_new_tab: false
+    label: 'BOOK NOW'
+    link: '/#'
+
+# Overrides any fields in the blueprint when viewing this component in the component browser
+preview:
+
+# Any extra CloudCannon inputs configuration to apply to the blueprint
+_inputs:
+  status:
+    type: toggle
+    label: Active Section
+  title:
+    type: markdown_simple
+    label: Title Section
+  description_simple:
+    type: markdown_simple
+    label: Description Section
+  background.color:
+    type: color
+    label: Background Color
+  background.image:
+    type: image
+    label: Background Image
+  image:
+    type: image
+    label: Image
+  image_alt:
+    type: text
+    label: Image Alt
+  button.label:
+    type: text
+    label: Button Label
+  button.link:
+    type: text
+    label: Button Link

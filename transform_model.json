@@ -1,0 +1,104 @@
+{
+  "service": {
+    "block": {
+      "_block_name": "services/item",
+      "status": true,
+      "is_show_switch_price": false,
+      "is_reverse": true,
+      "image": "/images/Glo-nail-spa-banner-03.jpg",
+      "image_alt": "Nails",
+      "background": {
+        "color": "#FFFFFF",
+        "image": ""
+      },
+      "width": "Half",
+      "label": "MANICURE",
+      "description_simple": null
+    },
+    "wrapper": "list_service",
+    "page_path": "content/service.yml",
+    "key_reverse": "is_reverse",
+    "reverse_default": true,
+    "product": {
+      "price": {
+        "external_key": "product_price"
+      },
+      "label": {
+        "external_key": "product_name"
+      },
+      "description_simple": {
+        "external_key": "product_description"
+      }
+    },
+    "category": {
+      "label": {
+        "external_key": "product_group_name"
+      },
+      "image": {
+        "external_key": "product_group_avatar"
+      },
+      "description_simple": {
+        "external_key": "product_group_description"
+      }
+    }
+  },
+  "gallery": {
+    "type": "category",
+    "block": {
+      "_block_name": "gallery/hero",
+      "status": true,
+      "sort": "Default",
+      "background_color": ""
+    },
+    "wrapper": "gallery_items",
+    "page_path": "content/gallery.yml",
+    "category": {
+      "label": {
+        "external_key": "category_title"
+      }
+    },
+    "wrapper_item": "item",
+    "item": {
+      "image": {
+        "external_key": "image"
+      },
+      "image_alt": {
+        "external_key": "image_alt"
+      }
+    }
+  },
+  "banner": {
+    "block": {
+      "_block_name": "section/hero",
+      "status": true
+    },
+    "wrapper": "banner_slides",
+    "page_path": "content/index.yml",
+    "items": {
+      "image": {
+        "external_key": "logo_src"
+      },
+      "image_alt": {
+        "external_key": "image_alt"
+      }
+    }
+  },
+  "footer": {},
+  "coupon": {
+    "block": {
+      "_block_name": "coupons/hero",
+      "status": true,
+      "background_color": "#ffffff"
+    },
+    "wrapper": "listImg",
+    "page_path": "content/coupons.yml",
+    "items": {
+      "image": {
+        "external_key": "image_src"
+      },
+      "image_alt": {
+        "external_key": "image_alt"
+      }
+    }
+  }
+}

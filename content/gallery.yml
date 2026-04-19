@@ -1,0 +1,146 @@
+title: Website Demo
+seo:
+  page_description:
+  canonical_url:
+  featured_image:
+  featured_image_alt:
+  author_twitter_handle:
+  open_graph_type:
+  no_index: false
+content_blocks:
+  - _block_name: gallery/hero
+    status: true
+    sort: "Default"
+    background_color: ""
+    gallery_items:
+      - label: Nails Design
+        is_hot: true
+        item:
+          - image: /images/Glo-nail-spa-banner-03.jpg
+            image_alt: Nails 1
+            is_hot: true
+            priority: 0
+            created_at: 1730344576000
+          - image: /images/Glo-nail-spa-banner-02.jpg
+            image_alt: Nails 1
+            is_hot: true
+            priority: 0
+            created_at: 1730344576000
+          - image: /images/Glo-nail-spa-banner-03.jpg
+            image_alt: Nails 1
+            is_hot: true
+            priority: 0
+            created_at: 1730344576000
+          - image: /images/Glo-nail-spa-banner-02.jpg
+            image_alt: Nails 1
+            is_hot: true
+            priority: 0
+            created_at: 1730344576000
+          - image: /images/Glo-nail-spa-banner-03.jpg
+            image_alt: Nails 1
+            is_hot: true
+            priority: 0
+            created_at: 1730344576000
+          - image: /images/Glo-nail-spa-banner-02.jpg
+            image_alt: Nails 1
+            is_hot: true
+            priority: 0
+            created_at: 1730344576000
+          - image: /images/Glo-nail-spa-banner-03.jpg
+            image_alt: Nails 1
+            is_hot: true
+            priority: 0
+            created_at: 1730344576000
+          - image: /images/Glo-nail-spa-banner-02.jpg
+            image_alt: Nails 1
+            is_hot: true
+            priority: 0
+            created_at: 1730344576000
+          - image: /images/Glo-nail-spa-banner-02.jpg
+            image_alt: Nails 1
+            is_hot: true
+            priority: 0
+            created_at: 1730344576000
+      - label: Nails Design (other)
+        is_hot: true
+        item:
+          - image: /images/Glo-nail-spa-banner-04.jpg
+            image_alt: Nails 1
+            is_hot: true
+            priority: 0
+            created_at: 1730344576000
+          - image: /images/Glo-nail-spa-banner-04.jpg
+            image_alt: Nails 1
+            is_hot: true
+            priority: 0
+            created_at: 1730344576000
+          - image: /images/Glo-nail-spa-banner-04.jpg
+            image_alt: Nails 1
+            is_hot: true
+            priority: 0
+            created_at: 1730344576000
+          - image: /images/Glo-nail-spa-banner-04.jpg
+            image_alt: Nails 1
+            is_hot: true
+            priority: 0
+            created_at: 1730344576000
+          - image: /images/Glo-nail-spa-banner-04.jpg
+            image_alt: Nails 1
+            is_hot: true
+            priority: 0
+            created_at: 1730344576000
+          - image: /images/Glo-nail-spa-banner-04.jpg
+            image_alt: Nails 1
+            is_hot: true
+            priority: 0
+            created_at: 1730344576000
+          - image: /images/Glo-nail-spa-banner-04.jpg
+            image_alt: Nails 1
+            is_hot: true
+            priority: 0
+            created_at: 1730344576000
+          - image: /images/Glo-nail-spa-banner-04.jpg
+            image_alt: Nails 1
+            is_hot: true
+            priority: 0
+            created_at: 1730344576000
+          - image: /images/Glo-nail-spa-banner-04.jpg
+            image_alt: Nails 1
+            is_hot: true
+            priority: 0
+            created_at: 1730344576000
+          - image: /images/Glo-nail-spa-banner-04.jpg
+            image_alt: Nails 1
+            is_hot: true
+            priority: 0
+            created_at: 1730344576000
+          - image: /images/Glo-nail-spa-banner-04.jpg
+            image_alt: Nails 1
+            is_hot: true
+            priority: 0
+            created_at: 1730344576000
+          - image: /images/Glo-nail-spa-banner-04.jpg
+            image_alt: Nails 1
+            is_hot: true
+            priority: 0
+            created_at: 1730344576000
+
+  - _block_name: section/contact
+    status: true
+    background:
+      color: ''
+      image: ''
+    map: <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3464.742267448642!2d-95.57343112478767!3d29.72722407508493!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8640ddc6ed681049%3A0x74ace03ed50728e8!2sFastboy%20Marketing%20%26%20Construction!5e0!3m2!1svi!2s!4v1705473409196!5m2!1svi!2s" class="w-full h-[450px]"></iframe>
+    social:
+      title: 'Follow us'
+      list_social:
+        - image: /images/icon-facebook.png
+          link: '/#'
+          open_new_tab: false
+        - image: /images/icon-instagram.png
+          link: '/#'
+          open_new_tab: false
+        - image: /images/icon-google.png
+          link: '/#'
+          open_new_tab: false
+  
